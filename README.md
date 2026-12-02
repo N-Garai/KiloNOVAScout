@@ -3,7 +3,9 @@
 Autonomous multi-messenger astronomy targeting agent. Processes NASA gravitational-wave, gamma-ray burst, and high-energy neutrino alerts, cross-matches with GLADE+ galaxy catalogs, computes observability with real weather data, and generates telescope slew scripts — all without human intervention until the final approval step.
 
 Built with [Strands Agents SDK](https://github.com/strands-agents/sdk-python) and designed to run on Render Free Tier (512 MB RAM, $0/month).
+## Demo
 
+[![Watch the demo](https://img.youtube.com/vi/SZFxUmGogYc/hqdefault.jpg)](https://youtu.be/SZFxUmGogYc)
 ---
 
 ## Who is this for?
